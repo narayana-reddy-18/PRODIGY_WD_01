@@ -1,0 +1,81 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navigation */
+nav {
+  position: fixed;
+  width: 100%;
+  background: linear-gradient(to right, #0057b8, #00b4d8);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+  transition: background 0.3s ease;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+  color: yellow;
+}
+
+.scrolled {
+  background: linear-gradient(to right, #003566, #0077b6);
+}
+
+/* Sections */
+section {
+  min-height: 100vh;
+  padding: 80px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Gradient Background for Home */
+#home {
+  background: linear-gradient(135deg, #1e90ff, #87cefa);
+  color: white;
+}
+
+#about {
+  background: #f1f1f1;
+}
+
+#services {
+  background: linear-gradient(135deg, #00b4d8, #90e0ef);
+}
+
+#contact {
+  background: #f1f1f1;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    background: rgba(0,0,0,0.8);
+    position: absolute;
+    top: 60px;
+    right: 0;
+    padding: 10px;
+    display: none;
+  }
+}
